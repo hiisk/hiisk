@@ -2,13 +2,7 @@
 
 <h1>Kang Hyeonseok (강현석)</h1>
 
-**Backend Engineer** | Order, Settlement & ERP Systems<br/>주문과 정산, 재무회계 데이터가 틀리지 않게 만드는 일을 합니다.
-
-[![Mail](https://img.shields.io/badge/jadexqz0@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jadexqz0@gmail.com)
-
-</div>
-
-<br/>
+**Backend Engineer** | Order, Settlement & ERP Systems<br/>주문과 정산, 재무회계 데이터가 틀리지 않게 만드는 일을 합니다.</div>
 
 ## 👋 About
 
